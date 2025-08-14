@@ -1,0 +1,284 @@
+<html>
+  <head>
+    <title>best city guide</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      a {
+        text-decoration: none;
+      }
+      .container {
+        width: 100%;
+        max-width: 1150px;
+        margin: 0 auto;
+        padding: 0 10px;
+      }
+      .header-section {
+        padding: 20px 10px;
+        border-bottom: 1px solid #3acec2;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 100%;
+        background-color: #fff;
+        overflow: hidden;
+        z-index: 2;
+      }
+      .header-section .header-section-flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .header-section .header-section-flex h1 {
+        font-size: 20px;
+        text-transform: capitalize;
+        color: #000;
+      }
+      .header-section ul {
+        display: flex;
+      }
+      .header-section ul li {
+        padding: 0 15px;
+      }
+      .header-section ul li a {
+        font-size: 20px;
+        text-transform: uppercase;
+        color: #3acec2;
+        transition: all 0.3s;
+      }
+      .header-section ul li a:hover {
+        color: #093a58;
+      }
+      .hero-section {
+        text-align: center;
+        background-color: 3acec2;
+        padding: 30px 0;
+        color: #fff;
+        margin-top: 83px;
+      }
+      .hero-section img {
+        width: 190px;
+        height: auto;
+        border-radius: 50%;
+      }
+      .hero-section h2,
+      .hero-section p {
+        font-size: 20px;
+      }
+      .hero-section p {
+        margin-bottom: 0;
+      }
+      .article .article-flex {
+        display: flex;
+      }
+      .article .col {
+        padding: 0 15px;
+      }
+      .article .col-1,
+      .article .col-3 {
+        width: 30%;
+      }
+      .article .col-2 {
+        width: 40%;
+      }
+      .article .col-2 img {
+        width: 100%;
+        height: auto;
+      }
+      .article .col-2 .holder {
+        position: relative;
+        text-align: center;
+      }
+      .article .col-2 .holder-caption {
+        position: absolute;
+        width: 100%;
+        bottom: 0;
+        right: 0;
+        background-color: rgba(23, 100, 256, 0.85);
+        color: #fff;
+        padding: 20px;
+      }
+      .article .col-2 .holder-caption h4,
+      .article .col-2 .holder-caption p {
+        margin: 0;
+      }
+      .article .col-2 .holder-caption h4 {
+        margin-bottom: 5px;
+      }
+      .footer {
+        text-align: center;
+        background-color: #d9e4ea;
+        padding: 20px 0;
+      }
+      .footer p {
+        margin: 0;
+      }
+      .support {
+        position: fixed;
+        bottom: 25px;
+        left: 25px;
+        background-color: yellow;
+        border: 1px solid black;
+        padding: 10px;
+        border-radius: 40px;
+        transition: all 0.3s;
+      }
+      .support p {
+        margin: 0;
+        transition: all 0.3s;
+      }
+      .support p:hover {
+        scale: 1.2;
+      }
+      .support:hover {
+        background-color: #093a58;
+        color: #fff;
+      }
+      @media (max-width: 1150px) {
+        .article .article-flex {
+          flex-wrap: wrap;
+        }
+        .article .col-1,
+        .article .col-3 {
+          width: 50%;
+        }
+        .article .col-2 {
+          width: 100%;
+          order: 3;
+        }
+      }
+      @media (max-width: 675px) {
+        .header-section ul li {
+          padding: 0 10px;
+        }
+        .header-section .header-section-flex {
+          flex-wrap: wrap;
+          flex-direction: column;
+          align-items: center;
+        }
+        .article .article-flex {
+          flex-wrap: wrap;
+        }
+        .article .col {
+          width: 100%;
+        }
+      }
+      @media (max-width: 450px) {
+        .header-section ul {
+          justify-content: center;
+          align-items: center;
+        }
+        .header-section ul li a {
+          font-size: 17px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-section">
+      <div class="container">
+        <div class="header-section-flex">
+          <div class="logo">
+            <a href="#"><h1>best city guide</h1></a>
+          </div>
+          <div class="main-menu">
+            <ul>
+              <li><a href="#">ice cream</a></li>
+              <li><a href="#">idonuts</a></li>
+              <li><a href="#">tea</a></li>
+              <li><a href="#">coffee</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-section">
+      <div class="container">
+        <img src="image/images.jpeg" />
+        <h2>The Best City</h2>
+        <p>The best drinks and eats in the best city ever</p>
+      </div>
+    </div>
+    <div class="article">
+      <div class="container">
+        <div class="article-flex">
+          <div class="col-1 col">
+            <h2>Welcome!</h2>
+            <p>everything in this city is worth waiting in line for</p>
+            <p>
+              Cupcake ipsum dolor site. Amet chocolate cake gummies jelly beans
+              candy bobbon brownie candy. Gingerbread powdor muffin. Icing
+              cotton candy. Croissant icing pie ice cream brownie I love
+              cheesecake cookie. Pastry chocolate pastry jelly croissant.
+            </p>
+            <p>
+              Cake sesame snaps sweet tart candy canes tiranisu I love oat cake
+              chocolate bar. Jelly beans pastry brownie suger plum pastry bear
+              claw tiramisu tootsie roll. Tootsie roll wafer I love chocolate
+              donuts.
+            </p>
+          </div>
+          <div class="col-2 col">
+            <h2>Great food</h2>
+            <div class="holder">
+              <img src="image/rec.jpg" />
+              <div class="holder-caption">
+                <h4>Some Header Content Caption</h4>
+                <p>
+                  "Lorem ipsum dolor sit amet consectetur adipisicing elit. sed
+                  do eiusmod tempor incidiunt ut labore et dolore magna aliqua.
+                  ut enim ad minim veniam"
+                </p>
+              </div>
+            </div>
+            <p>
+              macaroon pie brownie. Cookie marshmallow liquorice gingerbread
+              caramels toffee I love chocolate. Wafer lollipop desert. Bonbon
+              jelly beans pidding dessert suger plum. Marzipan toffee dragee
+              chocolate bar candy toffee pudding I love. Gummi bears bears pie
+              gingerbread lollipop.
+            </p>
+          </div>
+          <div class="col-3 col">
+            <h2>How to get here</h2>
+            <p>
+              <b>Plane:</b>Tiramisu caramels gummies chups lollipop muffin.
+              Jujibes chocholate caramels cheescake brownie lollipop dragee
+              cheesecake.
+            </p>
+            <p>
+              <b>Train:</b>Pie apple pie pudding I love wafer toffee liquorice
+              sesame snaps lemon drops. Lillipop gummi bears dessert muffin I
+              love fruitcake toffee pie.
+            </p>
+            <p>
+              <b>Car:</b> Jelly cotton candy bobon jelly-o jelly-o I love. I
+              love suger plum chocolate cake pie I love pastry liquorice.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="container">
+        <p>@2017 Residents of The Best City Ever.</p>
+      </div>
+    </div>
+    <div class="support">
+      <p>Support</p>
+    </div>
+  </body>
+</html>
